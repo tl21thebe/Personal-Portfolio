@@ -138,8 +138,8 @@
 
 .home-about-social-links {
   justify-content: center;
-  padding-top: 35px;
-  display: inline-block;
+  display: flex;
+  gap: 20px;
   position: relative;
   padding-inline-start: 0;
 }
