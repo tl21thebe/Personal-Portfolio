@@ -1,55 +1,59 @@
 import Typing from "@/components/Typing";
 import Image from "next/image";
+import About from "@/components/About";
 import { AiFillGithub, AiFillInstagram, AiFillLinkedin, AiFillGoogleCircle } from "react-icons/ai";
 
 export default function Home() {
   return (
-    <div className="flex flex-col sm:flex-row-reverse gap-50 flex-1 items-end pr-35 justify-center bg-zinc-50 font-montserrat dark:bg-black">
-        
-        <div className="flex flex-col items-center mb-10 gap-2 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-6xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            Hi There!
-          </h1>
-          <br/>
-          <h1 className="max-w-lg text-7xl font-semibold leading-15 tracking-tight text-black dark:text-zinc-50">
-            I&apos;m <span className="whitespace-nowrap text-[#4888FF]">Tiego Mokwena</span>
-          </h1>
-          <div className="typing-homeclass">
-            <Typing />
+    <main className="flex flex-col">
+      <div className="flex flex-col sm:flex-row-reverse gap-50 flex-1 items-end pr-35 justify-center bg-zinc-50 font-montserrat dark:bg-black">
+          <div className="flex flex-col items-center mb-10 gap-2 text-center sm:items-start sm:text-left">
+            <h1 className="max-w-xs text-6xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
+              Hi There!
+            </h1>
+            <br/>
+            <h1 className="max-w-lg text-7xl font-semibold leading-15 tracking-tight text-black dark:text-zinc-50">
+              I&apos;m <span className="whitespace-nowrap text-[#4888FF]">Tiego Mokwena</span>
+            </h1>
+            <div className="typing-homeclass">
+              <Typing />
+            </div>
+            <div className="sociallink-home">
+              <ul className="home-about-social-links">
+                <li className="socialicons">
+                  <a href="https://github.com/tl21thebe" target="_blank" rel="noreferrer">
+                    <AiFillGithub />
+                  </a>
+                </li>
+                <li className="socialicons">
+                  <a href="https://www.linkedin.com/in/tiego-mokwena" target="_blank" rel="noreferrer">
+                    <AiFillLinkedin />
+                  </a>
+                </li>
+                <li className="socialicons">
+                  <a href="https://www.instagram.com/tiego_mokwena" target="_blank" rel="noreferrer">
+                    <AiFillInstagram />
+                  </a>
+                </li>
+                <li className="socialicons">
+                  <a href="mailto:tl21thebe@gmail.com" target="_blank" rel="noreferrer">
+                    <AiFillGoogleCircle />
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
-          <div className="sociallink-home">
-            <ul className="home-about-social-links">
-              <li className="socialicons">
-                <a href="https://github.com/tl21thebe" target="_blank" rel="noreferrer">
-                  <AiFillGithub />
-                </a>
-              </li>
-              <li className="socialicons">
-                <a href="https://www.linkedin.com/in/tiego-mokwena" target="_blank" rel="noreferrer">
-                  <AiFillLinkedin />
-                </a>
-              </li>
-              <li className="socialicons">
-                <a href="https://www.instagram.com/tiego_mokwena" target="_blank" rel="noreferrer">
-                  <AiFillInstagram />
-                </a>
-              </li>
-              <li className="socialicons">
-                <a href="mailto:tl21thebe@gmail.com" target="_blank" rel="noreferrer">
-                  <AiFillGoogleCircle />
-                </a>
-              </li>
-            </ul>
+          <div className="flex flex-col sm:items-center pl-20 mb-10">
+            <Image 
+              src="/portrait/Tiego-Mokwena.jpeg"
+              alt="Tiego Mokwena"
+              width={800}
+              height={900}
+              className="rounded-md"
+              />
           </div>
-        </div>
-        <div className="flex flex-col sm:items-center bg-black">
-          <Image 
-            src="/portrait/Tiego-Mokwena.jpeg"
-            alt="Tiego Mokwena"
-            width={800}
-            height={600}
-            />
-        </div>
-    </div>
+      </div>
+      <About />
+    </main>
   );
 }

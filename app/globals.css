@@ -136,6 +136,12 @@
   color: #4a464e;
 }
 
+.socialicons:hover{
+  color: #4a464e;
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 0.75rem deepskyblue);
+}
+
 .home-about-social-links {
   justify-content: center;
   display: flex;
