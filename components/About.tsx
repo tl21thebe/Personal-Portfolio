@@ -63,6 +63,36 @@ const About: React.FC = () => {
                     </h3>
                 </div>
             </div>
+            <div className="py-16 md:py-24 bg-background border-b border-border">
+                <div className="text-center mb-12 md:mb-16">
+                    <span className="text-[#4888FF] font-bold text-4xl tracking-wider">
+                        My Journey
+                    </span>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-10 relative pl-40 pr-40">
+                    <div className="nx-march hidden md:block absolute top-12 left-[15%] right-[15%]" />
+                    {TIMELINE.map((item, idx) => (
+                        <div className="relative flex flex-col items-center text-center px-4">
+                            <div className="relative z-15 w-20 h-20 rounded-full bg-muted border border-border flex items-center justify-center mb-5 shadow-sm">
+                                <span className="nx-ring absolute inset-0 rounded-full border-2 border-[#4888FF]"
+                                      style={{ '--d': `${idx * 0.6}s` } as React.CSSProperties}
+                                      aria-hidden="true"
+                                />
+                                {item.icon}
+                                <span className="absolute -top-2 -right-6 w-10 h-10 rounded-full bg-[#4888FF] text-white text-[10px] font-extrabold flex items-center justify-center border-2 border-background shadow-sm">
+                                    {item.num}
+                                </span>
+                            </div>
+                            <h3 className="text-base font-bold text-foreground mb-2 tracking-tight">
+                                {item.title}
+                            </h3>
+                            <p className="text-muted-foreground text-lg max-w-[240px] leading-relaxed">
+                                {item.desc}
+                            </p>
+                        </div>
+                    ))}
+                </div>
+            </div>
         </section>
     )
 }
