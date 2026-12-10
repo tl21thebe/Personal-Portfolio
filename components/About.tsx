@@ -1,4 +1,33 @@
 import React from "react";
+import { BookOpen, Microscope, Laptop, GraduationCap } from "lucide-react";
+
+const TIMELINE = [
+
+    {
+        num: '01',
+        icon: <BookOpen className="w-8 h-8 text-[#4888FF]" />,
+        title: 'National Senior Certificate',
+        desc: 'Completed High School and matriculated with an overall overage of 79%',
+    },
+    {
+        num: '02',
+        icon: <Microscope className="w-8 h-8 text-[#4888FF]" />,
+        title: 'BSc Biological Science',
+        desc: 'Began my first year of university in Biological Sciences, and studied for one year.',
+    },
+    {
+        num: '03',
+        icon: <Laptop className="w-8 h-8 text-[#4888FF]" />,
+        title: 'BSc Computer Science',
+        desc: 'I then transferred to Computer Science where I began building my knowledge of software systems.',
+    },
+    {
+        num: '04',
+        icon: <GraduationCap className="w-8 h-8 text-[#4888FF]" />,
+        title: 'Graduation',
+        desc: 'I am expected to graduate mid-2027 and officially obtain my qualification of BSc Computer Science.'
+    },
+];
 
 const About: React.FC = () => {
     return (
