@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 
 const About: React.FC = () => {
     return (
@@ -14,17 +13,18 @@ const About: React.FC = () => {
                     graduate and junior roles in software development, DevOps, testing, data and IT support. 
                 </h2>
             </div>
-            <div className="flex flex-col sm:flex-row-reverse gap-50 flex-1 items-end justify-center bg-zinc-50">
-                <div className="flex flex-col sm:items-center pr-20">
-                    <Image 
-                        src="/portrait/Tiego-Mokwena.jpeg"
-                        alt="Man Coding"
-                        width={800}
-                        height={800}
-                        className="rounded-md"
-                        />
+            <div className="flex flex-col sm:flex-row-reverse gap-8 pl-20 pr-25 flex-1 items-center bg-zinc-50">
+                <div className="relative w-full sm:flex-[1.2] h-[360px] sm:h-[480px] lg:h-[350px] overflow-hidden rounded-2xl shadow-xl bg-slate-100">
+                    <video 
+                        src="/portrait/Boy-Coding.mp4"
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        className="block w-full h-full object-contain"
+                    />
                 </div>
-                <div className="flex flex-col items-center gap-2 pl-20 pr-60 text-center sm:items-start sm:text-left">
+                <div className="flex min-w-0 flex-col items-center gap-2 sm:flex-1 text-center sm:items-start sm:text-left">
                     <h3 className="text-lg font-semibold text-[#4a464e]">
                          I build full
                         stack web applications with TypeScript, NestJS, React and PostgreSQL, and I have led a team as project
