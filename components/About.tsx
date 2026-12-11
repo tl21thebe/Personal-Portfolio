@@ -1,4 +1,5 @@
 import React from "react";
+import ScrollAnimation from "@/components/ScrollAnimation";
 import { BookOpen, Microscope, Laptop, GraduationCap } from "lucide-react";
 
 const TIMELINE = [
