@@ -48,6 +48,56 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+#timeline { scroll-margin-top: 4rem; }
+
+@keyframes nx-word   { from { opacity: 0; transform: translateY(28px) scale(.97); filter: blur(9px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes nx-fade   { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes nx-rise   { from { opacity: 0; transform: translateY(20px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes nx-glow   { 0%, 100% { opacity: .35; transform: scale(1); } 50% { opacity: .65; transform: scale(1.15); } }
+@keyframes nx-cue    { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 8px); } }
+@keyframes nx-cue-ring { 0% { transform: translate(-50%, 0) scale(1); opacity: .7; } 100% { transform: translate(-50%, 0) scale(1.6); opacity: 0; } }
+@keyframes nx-wheel  { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+@keyframes nx-march  { to { background-position: 16px 0; } }
+@keyframes nx-ring   { 0% { transform: scale(1); opacity: .5; } 100% { transform: scale(1.75); opacity: 0; } }
+@keyframes nx-shine  { 0% { transform: translateX(-160%) skewX(-20deg); } 60%, 100% { transform: translateX(420%) skewX(-20deg); } }
+@keyframes nx-scan   { 0%, 100% { top: 10%; } 50% { top: 86%; } }
+@keyframes nx-field  { 0%, 15% { opacity: .25; } 35%, 80% { opacity: 1; } 100% { opacity: .25; } }
+@keyframes nx-tick   { 0%, 30% { opacity: 1; } 33.4%, 100% { opacity: 0; } }
+@keyframes nx-drain  { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+@keyframes nx-spine  { 0% { transform: translateY(70px); opacity: 0; } 20%, 80% { transform: none; opacity: 1; } 100% { transform: translateY(-8px); opacity: 0; } }
+@keyframes nx-pulse  { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(1.6); } }
+
+.nx-word  { display: inline-block; margin-right: .2em; animation: nx-word .9s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * .1s + .15s); }
+.nx-fade  { animation: nx-fade .8s cubic-bezier(.2,.7,.2,1) both; animation-delay: var(--d, 0s); }
+.nx-glow  { animation: nx-glow 7s ease-in-out infinite; }
+.nx-cue   { animation: nx-cue 2.2s ease-in-out infinite; }
+.nx-cue:hover { animation-play-state: paused; }
+.nx-cue-ring { position: absolute; left: 50%; bottom: 0; width: 44px; height: 44px; border-radius: 9999px; border: 2px solid #00B4D8; pointer-events: none; animation: nx-cue-ring 2.4s ease-out infinite; }
+.nx-cue-ring.delay { animation-delay: 1.2s; }
+.nx-wheel { animation: nx-wheel 1.8s ease-in-out infinite; }
+.nx-march { height: 2px; background-image: repeating-linear-gradient(90deg, #00B4D8 0 8px, transparent 8px 16px); background-size: 16px 2px; animation: nx-march 1s linear infinite; }
+.nx-ring  { animation: nx-ring 2.4s ease-out infinite; animation-delay: var(--d, 0s); }
+.nx-shine { position: relative; overflow: hidden; }
+.nx-shine::after { content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 35%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); animation: nx-shine 3.6s ease-in-out infinite; }
+
+.nx-card { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.nx-card:hover { transform: translateY(-6px); border-color: #00B4D8; box-shadow: 0 16px 40px -14px rgba(0, 180, 216, .5); }
+
+.nx-scan  { animation: nx-scan 3.2s ease-in-out infinite; }
+.nx-field { animation: nx-field 3.2s ease-in-out infinite; animation-delay: var(--d, 0s); }
+.nx-tick  { opacity: 0; animation: nx-tick 4.5s linear infinite; animation-delay: var(--d, 0s); }
+.nx-drain { transform-origin: left; animation: nx-drain 4.5s linear infinite; }
+.nx-spine { animation: nx-spine 5s ease-in-out infinite; animation-delay: calc(var(--i) * .3s); }
+.nx-pulse { animation: nx-pulse 1.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-word, .nx-fade, .nx-glow, .nx-cue, .nx-cue-ring, .nx-wheel, .nx-march, .nx-ring, .nx-shine::after,
+  .nx-scan, .nx-field, .nx-drain, .nx-spine, .nx-pulse { animation: none; }
+  .nx-tick:first-child { opacity: 1; }
+  .nx-card:hover { transform: none; }
+}
+
 @media screen and (max-width: 640px) {
   .skillsGrid{
     display: grid;
