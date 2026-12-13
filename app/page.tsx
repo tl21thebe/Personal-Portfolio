@@ -2,6 +2,7 @@ import Typing from "@/components/Typing";
 import Image from "next/image";
 import About from "@/components/About";
 import Skills from "@/components/Skills";
+import ContactMe from "@/components/ContactMe";
 import ScrollAnimation from "@/components/ScrollAnimation";
 import { AiFillGithub, AiFillInstagram, AiFillLinkedin, AiFillGoogleCircle } from "react-icons/ai";
 
@@ -67,6 +68,7 @@ export default function Home() {
       </div>
       <About />
       <Skills />
+      <ContactMe />
     </main>
   );
 }
