@@ -5,9 +5,9 @@ import ScrollAnimation from "./ScrollAnimation";
 const Skills: React.FC = () => {
     return (
         <section className="flex flex-col mb-25">
-            <div className="flex flex-col flex-1 items-start mt-5 pl-20 justify-center bg-zinc font-montserrat">
+            <div className="flex flex-col flex-1 items-start mt-5 mb-10 pl-20 justify-center bg-zinc font-montserrat">
                 <ScrollAnimation delay={650}>
-                    <h1 className="max-w-xl text-6xl font-semibold leading-10 tracking-tight text-black">
+                    <h1 className="max-w-xl text-5xl font-semibold leading-10 tracking-tight text-black">
                         My Technical Skills.
                     </h1>
                 </ScrollAnimation>
@@ -21,7 +21,26 @@ const Skills: React.FC = () => {
                     </ScrollAnimation>
                     <ScrollAnimation delay={950}>
                         <div className="skillsGrid">
-                            <Skill src="" alt="" title="" />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo" title="JavaScript" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript Logo" title="TypeScript" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ Logo" title="C++" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java Logo" title="Java" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo" title="Python" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" alt="HTML5 Logo" title="HTML5" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" alt="CSS3 Logo" title="CSS3" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS Logo" title="Tailwind CSS" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySQL Logo" title="MySQL" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL Logo" title="PostgreSQL" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js Logo" title="Node.js" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" alt="Next.js Logo" title="Next.js" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="NestJS Logo" title="NestJS" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" alt="React Logo" title="React" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" alt="Git Logo" title="Git" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" alt="GitHub Logo" title="GitHub" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" alt="Docker Logo" title="Docker" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Microsoft Azure Logo" title="Microsoft Azure" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux Logo" title="Linux" width={128} height={128} />
+                            <Skill src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma Logo" title="Figma" width={128} height={128} />
                         </div>
                     </ScrollAnimation>
                 </div>

@@ -36,7 +36,7 @@ const About: React.FC = () => {
         <section className="flex flex-col mb-25">
             <div className="flex flex-col flex-1 items-start mt-25 pl-20 justify-center bg-zinc-50 font-montserrat">
                 <ScrollAnimation delay={550}>
-                    <h1 className="max-w-xs text-6xl font-semibold leading-10 tracking-tight text-black">
+                    <h1 className="max-w-xs text-5xl font-semibold leading-10 tracking-tight text-black">
                         About Me.
                     </h1>
                 </ScrollAnimation>
