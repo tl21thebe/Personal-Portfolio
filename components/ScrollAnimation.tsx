@@ -3,9 +3,9 @@
 import { useEffect, useRef, ReactNode } from 'react';
 
 interface ScrollAnimationProps {
-    children: ReactNode
-    className?: string
-    delay?: number
+    readonly children: ReactNode
+    readonly className?: string
+    readonly delay?: number
 }
 
 export default function ScrollAnimation({
@@ -13,7 +13,7 @@ export default function ScrollAnimation({
     children,
     className = '',
     delay = 0
-}:{ children: ReactNode; className?: string; delay?: number }) {
+}: ScrollAnimationProps) {
     const animeRef = useRef<HTMLDivElement>(null)
 
     useEffect(() => {

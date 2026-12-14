@@ -9,7 +9,7 @@ import { AiFillGithub, AiFillInstagram, AiFillLinkedin, AiFillGoogleCircle } fro
 export default function Home() {
   return (
     <main className="flex flex-col">
-      <div className="flex flex-col sm:flex-row-reverse gap-50 flex-1 items-end mt-10 pr-35 justify-center bg-zinc-50 font-montserrat">
+      <div className="flex flex-col sm:flex-row-reverse gap-50 flex-1 items-end pr-35 justify-center bg-zinc-50 font-montserrat">
           <div className="flex flex-col items-center mb-10 gap-2 text-center sm:items-start sm:text-left">
             <ScrollAnimation delay={550}>
               <h1 className="max-w-xs text-5xl font-semibold leading-10 tracking-tight text-black">

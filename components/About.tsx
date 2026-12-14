@@ -82,7 +82,7 @@ const About: React.FC = () => {
                 <div id="timeline" className="grid grid-cols-1 md:grid-cols-4 gap-10 relative pl-40 pr-40">
                     <div className="nx-march hidden md:block absolute top-12 left-[15%] right-[15%]" />
                     {TIMELINE.map((item, idx) => (
-                        <ScrollAnimation key={idx} delay={idx * 500}>
+                        <ScrollAnimation key={item.num} delay={idx * 500}>
                             <div className="relative flex flex-col items-center text-center px-4">
                                 <div className="relative z-15 w-20 h-20 rounded-full bg-muted border border-border flex items-center justify-center mb-5 shadow-sm">
                                     <span className="nx-ring absolute inset-0 rounded-full border-2 border-[#4888FF]"
