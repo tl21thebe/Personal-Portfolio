@@ -335,6 +335,20 @@
   line-height: 100%;
 }
 
+.resume {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  justify-content: center;
+}
+
+.certificate-section {
+  position: relative;
+  padding-bottom: 70px !important;
+  padding-top: 0px !important;
+  background-color: whitesmoke;
+  color:#060c2c;
+}
+
 .iconBtn {
   display: flex;
   align-items: center;
