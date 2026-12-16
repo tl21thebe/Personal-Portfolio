@@ -39,22 +39,22 @@ const certificates = [
 export default function Certificates() {
     return (
         <section className="flex flex-col">
-            <div className="relative py-30 bg-[#000f2b] overflow-hidden">
+            <div className="relative overflow-hidden bg-[#000f2b] py-16 sm:py-24">
                 <div className="absolute inset-0 opacity-20">
-                    <Image src="/../portrait/certification.jpg"
+                    <Image src="/portrait/certification.jpg"
                         alt="Certificates Hero Section"
                         fill
                         className="object-cover"
                         priority
                     />
                 </div>
-                <div className="container-content relative z-10 text-center text-white">
-                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-8 py-8 rounded-full text-2xl font-semibold mb-5 tracking-wide uppercase">
-                        <span>CERTIFICATES</span>
-                    </div>
+                <div className="relative z-10 px-4 text-center text-white">
+                    <h1 className="inline-flex items-center rounded-full bg-white/10 px-6 py-5 text-2xl font-semibold tracking-wide uppercase backdrop-blur-sm sm:px-8 sm:py-8 sm:text-3xl">
+                        Certificates
+                    </h1>
                 </div>
             </div>
-            <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 p-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-5 p-4 sm:grid-cols-2 sm:gap-6 sm:p-6 lg:grid-cols-3">
                 {certificates.map((certificate) => (
                     <a key={certificate.src}
                         href={certificate.src}
@@ -62,8 +62,8 @@ export default function Certificates() {
                         rel="noreferrer"
                         className="block"
                     >
-                        <Card className="flex h-72 flex-col overflow-hidden transition hover:-translate-y-1 hover:shadow-lg">
-                            <div className="relative h-1/2 w-full shrink-0">
+                        <Card className="flex h-full min-h-64 flex-col overflow-hidden transition hover:-translate-y-1 hover:shadow-lg">
+                            <div className="relative aspect-video w-full shrink-0">
                                 <Image src={certificate.src}
                                     alt={`Preview of ${certificate.title} certificate`}
                                     fill

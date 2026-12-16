@@ -9,17 +9,16 @@ import { AiFillGithub, AiFillInstagram, AiFillLinkedin, AiFillGoogleCircle } fro
 export default function Home() {
   return (
     <main className="flex flex-col">
-      <div className="flex flex-col sm:flex-row-reverse gap-50 flex-1 items-end pr-35 justify-center bg-zinc-50 font-montserrat">
-          <div className="flex flex-col items-center mb-10 gap-2 text-center sm:items-start sm:text-left">
+      <section className="flex flex-1 flex-col items-center justify-center gap-8 bg-zinc-50 px-4 py-12 font-montserrat sm:flex-row-reverse sm:gap-10 sm:px-8 sm:py-16 lg:gap-16 lg:px-16">
+          <div className="flex w-full max-w-2xl flex-col items-center gap-2 text-center sm:items-start sm:text-left">
             <ScrollAnimation delay={550}>
-              <h1 className="max-w-xs text-5xl font-semibold leading-10 tracking-tight text-black">
+              <h1 className="text-4xl font-semibold leading-tight tracking-tight text-black sm:text-5xl">
                 Hi There!
               </h1>
             </ScrollAnimation>
-            <br/>
             <ScrollAnimation delay={850}>
-              <h1 className="max-w-lg text-6xl font-semibold leading-15 tracking-tight text-black">
-                I&apos;m <span className="whitespace-nowrap text-[#4888FF]">Tiego Mokwena</span>
+              <h1 className="text-4xl font-semibold leading-tight tracking-tight text-black sm:text-5xl lg:text-6xl">
+                I&apos;m <span className="text-[#4888FF]">Tiego Mokwena</span>
               </h1>
             </ScrollAnimation>
             <ScrollAnimation delay={950}>
@@ -55,17 +54,19 @@ export default function Home() {
             </ScrollAnimation>
           </div>
           <ScrollAnimation delay={950}>
-            <div className="flex flex-col sm:items-center pl-20 mb-10">
+            <div className="w-full max-w-sm sm:max-w-md">
               <Image 
                 src="/portrait/Tiego-Mokwena.jpeg"
                 alt="Tiego Mokwena"
                 width={800}
                 height={900}
-                className="rounded-md"
+                priority
+                sizes="(max-width: 640px) 90vw, (max-width: 1024px) 45vw, 35vw"
+                className="h-auto w-full rounded-md"
                 />
             </div>
           </ScrollAnimation>
-      </div>
+      </section>
       <About />
       <Skills />
       <ContactMe />
