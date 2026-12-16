@@ -33,24 +33,24 @@ const TIMELINE = [
 const About: React.FC = () => {
     return (
         
-        <section className="flex flex-col mb-25">
-            <div className="flex flex-col flex-1 items-start mt-25 pl-20 justify-center bg-zinc-50 font-montserrat">
+        <section className="mb-16 flex flex-col sm:mb-24">
+            <div className="flex flex-col items-start justify-center bg-zinc-50 px-4 pt-16 font-montserrat sm:px-8 sm:pt-24 lg:px-16">
                 <ScrollAnimation delay={550}>
-                    <h1 className="max-w-xs text-5xl font-semibold leading-10 tracking-tight text-black">
+                    <h1 className="text-4xl font-semibold leading-tight tracking-tight text-black sm:text-5xl">
                         About Me.
                     </h1>
                 </ScrollAnimation>
             </div>
-            <div className="flex flex-col flex-1 items-end pl-100 pr-20 mt-15 mb-10">
+            <div className="mx-auto mt-8 mb-8 w-full max-w-5xl px-4 sm:mt-12 sm:px-8 lg:px-12">
                 <ScrollAnimation delay={650}>
-                    <h2 className="text-3xl font-semibold text-[#4a464e]">Final-year BSc Computer Science student at the University of Pretoria, graduating in 2027 and seeking
+                    <h2 className="text-xl font-semibold leading-relaxed text-[#4a464e] sm:text-2xl lg:text-3xl">Final-year BSc Computer Science student at the University of Pretoria, graduating in 2027 and seeking
                         graduate and junior roles in software development, DevOps, testing, data and IT support. 
                     </h2>
                 </ScrollAnimation>
             </div>
             <ScrollAnimation delay={850}>
-                <div className="flex flex-col sm:flex-row-reverse gap-8 pl-20 pr-25 flex-1 items-center bg-zinc-50">
-                    <div className="relative w-full sm:flex-[1.2] h-[360px] sm:h-[480px] lg:h-[350px] overflow-hidden rounded-2xl shadow-xl bg-slate-100">
+                <div className="flex flex-col items-center gap-8 bg-zinc-50 px-4 sm:flex-row-reverse sm:px-8 lg:px-16">
+                    <div className="relative h-64 w-full overflow-hidden rounded-2xl bg-slate-100 shadow-xl sm:h-80 sm:flex-[1.2] lg:h-[350px]">
                         <video 
                             src="/portrait/Boy-Coding.mp4"
                             autoPlay
@@ -61,7 +61,7 @@ const About: React.FC = () => {
                         />
                     </div>
                     <div className="flex min-w-0 flex-col items-center gap-2 sm:flex-1 text-center sm:items-start sm:text-left">
-                        <h3 className="text-lg font-semibold text-[#4a464e]">
+                        <h3 className="text-base font-semibold leading-relaxed text-[#4a464e] sm:text-lg">
                             I build full
                             stack web applications with TypeScript, NestJS, React and PostgreSQL, and I have led a team as project
                             manager and Scrum Master through a complete Agile software engineering project, from requirements
@@ -71,15 +71,15 @@ const About: React.FC = () => {
                     </div>
                 </div>
             </ScrollAnimation>
-            <div className="py-16 md:py-24 bg-background border-b border-border">
+            <div className="border-b border-border bg-background py-12 sm:py-16 md:py-24">
                 <ScrollAnimation delay={650}>
-                    <div className="text-center mb-12 md:mb-16">
-                        <span className="text-[#4888FF] font-bold text-4xl tracking-wider">
+                    <div className="mb-10 px-4 text-center sm:mb-16">
+                        <span className="text-3xl font-bold tracking-wider text-[#4888FF] sm:text-4xl">
                             My Journey
                         </span>
                     </div>
                 </ScrollAnimation>
-                <div id="timeline" className="grid grid-cols-1 md:grid-cols-4 gap-10 relative pl-40 pr-40">
+                <div id="timeline" className="relative grid grid-cols-1 gap-10 px-4 sm:px-8 md:grid-cols-2 lg:grid-cols-4 lg:px-12">
                     <div className="nx-march hidden md:block absolute top-12 left-[15%] right-[15%]" />
                     {TIMELINE.map((item, idx) => (
                         <ScrollAnimation key={item.num} delay={idx * 500}>

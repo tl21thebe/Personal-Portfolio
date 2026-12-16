@@ -4,18 +4,18 @@ import ScrollAnimation from "./ScrollAnimation";
 
 const Skills: React.FC = () => {
     return (
-        <section className="flex flex-col mb-25">
-            <div className="flex flex-col flex-1 items-start mt-5 mb-10 pl-20 justify-center bg-zinc font-montserrat">
+        <section className="mb-16 flex flex-col sm:mb-24">
+            <div className="flex flex-col items-start justify-center bg-zinc px-4 pt-5 pb-8 font-montserrat sm:px-8 lg:px-16">
                 <ScrollAnimation delay={650}>
-                    <h1 className="max-w-xl text-5xl font-semibold leading-10 tracking-tight text-black">
+                    <h1 className="text-4xl font-semibold leading-tight tracking-tight text-black sm:text-5xl">
                         My Technical Skills.
                     </h1>
                 </ScrollAnimation>
             </div>
             <div className="skills">
-                <div className="py-16 md:py-24 text-center border-b border-border">
+                <div className="border-b border-border px-4 py-12 text-center sm:px-8 sm:py-16 md:py-24">
                     <ScrollAnimation delay={750}>
-                        <span className="text-[#4888FF] font-bold text-4xl tracking-wider">
+                        <span className="text-2xl font-bold tracking-wider text-[#4888FF] sm:text-3xl lg:text-4xl">
                             I have experience with these technologies
                         </span>
                     </ScrollAnimation>

@@ -29,7 +29,7 @@ function CV() {
 
     return (
         <section className="flex flex-col">
-            <div className="relative py-20 bg-[#000f2b] overflow-hidden">
+            <div className="relative overflow-hidden bg-[#000f2b] py-16 sm:py-20">
                 <div className="absolute inset-0 opacity-20">
                     <Image 
                         src="/portrait/cv.jpg"
@@ -39,15 +39,15 @@ function CV() {
                         priority
                     />
                 </div>
-                <div className="container-content relative z-10 text-center text-white">
-                    <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-8 py-8 rounded-full text-2xl font-semibold mb-5 tracking-wide uppercase">
-                        <span>CURRICULUM VITAE</span>
-                    </div>
+                <div className="relative z-10 px-4 text-center text-white">
+                    <h1 className="inline-flex items-center rounded-full bg-white/10 px-5 py-5 text-xl font-semibold tracking-wide uppercase backdrop-blur-sm sm:px-8 sm:py-8 sm:text-3xl">
+                        Curriculum Vitae
+                    </h1>
                 </div>
             </div>
             <div className="certificate-section">
                 <div className="resume flex justify-center">
-                    <PdfViewer file={cvLink} scale={width > 786 ? 1.6 : 0.4} />
+                    <PdfViewer file={cvLink} scale={Math.min(width / 720, 1.6)} />
                 </div>
                 <div className="flex justify-center">
                     <Button
